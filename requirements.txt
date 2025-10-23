@@ -1,0 +1,19 @@
+# MariaDB MCP Server Requirements
+# Python 3.8+ required
+
+# MCP Framework
+mcp>=1.0.0
+
+# Database connector
+mariadb>=1.1.10
+
+# Async support
+asyncio
+
+# Standard library modules (included with Python)
+# - json
+# - logging
+# - os
+# - enum
+# - datetime
+# - decimal
